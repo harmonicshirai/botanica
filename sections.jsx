@@ -53,9 +53,6 @@ const Hero = () => (
             <span><Icon.Monitor size={16}/> オンライン対応</span>
           </div>
         </div>
-        <div className="hero-photo">
-          <img src="assets/hero-girl.jpg?v=2" alt="オンライン授業を受ける生徒" />
-        </div>
       </div>
     </div>
   </section>
@@ -114,23 +111,25 @@ const NavyBand = ({children}) => (
 
 const Service = () => (
   <section className="service" id="service">
-    <div style={{position:'absolute',top:120,left:-20,opacity:.4}}><LeafSpray size={220} color="#88a890"/></div>
-    <div className="container">
-      <div className="service-hero">
-        <div>
-          <span className="label-pill"><Icon.Sprout size={14}/> サービス内容</span>
-          <h2>リアルに伝わる、<br/><span style={{color:'var(--green)'}}>オンライン個別指導。</span></h2>
-          <p>Zoom・iPad・書画カメラを活用し、<br/>離れていても「手元まで見える」学習支援を実現します。</p>
+    <div className="service-bg">
+      <div className="container">
+        <div className="service-hero">
+          <div>
+            <span className="label-pill"><Icon.Sprout size={14}/> サービス内容</span>
+            <h2>リアルに伝わる、<br/><span style={{color:'var(--green)'}}>オンライン個別指導。</span></h2>
+            <p>Zoom・iPad・書画カメラを活用し、<br/>離れていても「手元まで見える」学習支援を実現します。</p>
+          </div>
         </div>
-        <div className="service-photo"><img src="assets/service-hero.jpg?v=2" alt="オンライン授業の様子"/></div>
       </div>
+    </div>
+    <div className="container" style={{paddingTop:60}}>
 
       <OrnTitle>指導システム</OrnTitle>
       <div className="systems" style={{marginTop:30}}>
         {[
-          {n:1, src:'assets/system-zoom.jpg?v=2', t:'Zoomで双方向指導', d:'表情や反応を見ながら、対話を大切に進めます。'},
-          {n:2, src:'assets/system-ipad.jpg?v=2', t:'iPadでスムーズ受講', d:'タブレット活用で、場所を選ばず安定して学べます。'},
-          {n:3, src:'assets/system-doc.jpg?v=2', t:'書画カメラで手元指導', d:'ノートや問題の途中式まで確認し、つまずきを見逃しません。'},
+          {n:1, src:'assets/system-zoom.jpg?v=3', t:'Zoomで双方向指導', d:'表情や反応を見ながら、対話を大切に進めます。'},
+          {n:2, src:'assets/system-ipad.jpg?v=3', t:'iPadでスムーズ受講', d:'タブレット活用で、場所を選ばず安定して学べます。'},
+          {n:3, src:'assets/system-doc.jpg?v=3', t:'書画カメラで手元指導', d:'ノートや問題の途中式まで確認し、つまずきを見逃しません。'},
         ].map(s=>(
           <div className="system-card" key={s.n}>
             <div className="system-num">{s.n}</div>
@@ -142,7 +141,7 @@ const Service = () => (
       </div>
 
       <div className="friendly">
-        <div className="friendly-photo"><img src="assets/service-mid.jpg?v=2" alt="授業を受ける生徒"/></div>
+        <div className="friendly-photo"><img src="assets/service-mid.jpg?v=3" alt="授業を受ける生徒"/></div>
         <div>
           <div style={{textAlign:'center',marginBottom:14}}><LeafSprig size={70}/></div>
           <h3 style={{textAlign:'center'}}>現場で使いやすい、わかりやすい仕組み</h3>
@@ -210,7 +209,7 @@ const Method = () => (
           <h2>学びは、<br/><span style={{color:'var(--green)'}}>未来の選択肢を広げる訓練。</span></h2>
           <p>ボタニカは、単に勉強を教える場ではありません。<br/>情報を集め、自分で考え、選び取る力を育てるための<br/>個別学習支援を行います。</p>
         </div>
-        <div className="method-photo"><img src="assets/representative.jpg?v=2" alt="代表メッセージ"/></div>
+        <div className="method-photo"><img src="assets/representative.jpg?v=3" alt="代表メッセージ"/></div>
       </div>
 
       <div className="quote-card">
